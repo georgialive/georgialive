@@ -130,3 +130,5 @@ to hear about it!
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ddd6fe,50:c4b5fd,100:93c5fd&height=100&section=footer" width="100%" alt="Purple and blue wave footer" />
+
+☕ [Buy me a coffee](https://buy.stripe.com/bJe00iagrf9o1LceU4fYY00) · Thanks for supporting my independent projects!
